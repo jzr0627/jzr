@@ -1,0 +1,338 @@
+[
+  {
+    "id": "P001",
+    "title": "互联网60秒",
+    "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/P001-互联网60秒/分析.md",
+    "primary_logic": "编目型",
+    "tags": [
+      1
+    ],
+    "source_kind": "用户PPT",
+    "source": "image53.png",
+    "evidence_level": "图像已观察；业务源数据未完整恢复",
+    "parent_artwork": null
+  },
+  {
+    "id": "P002",
+    "title": "Cobbled Classics 2015骑行统计",
+    "path": "02-信息图形类型案例/01-混合型-Mixed-Charts/案例/P002-Cobbled Classics 2015骑行统计/分析.md",
+    "primary_logic": "编目型",
+    "tags": [
+      1
+    ],
+    "source_kind": "用户PPT",
+    "source": "image57.png",
+    "evidence_level": "图像已观察；业务源数据未完整恢复",
+    "parent_artwork": null
+  },
+  {
+    "id": "P003",
+    "title": "Gestalt原则教学长图",
+    "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/P003-Gestalt原则教学长图/分析.md",
+    "primary_logic": "编目型",
+    "tags": [
+      2,
+      4,
+      6
+    ],
+    "source_kind": "用户PPT",
+    "source": "image31.png",
+    "evidence_level": "图像已观察；业务源数据未完整恢复",
+    "parent_artwork": null
+  },
+  {
+    "id": "P004",
+    "title": "Gestalt简化与相似性对照局部",
+    "path": "02-信息图形类型案例/02-文字型列表型-Informational-List/案例/P004-Gestalt简化与相似性对照局部/分析.md",
+    "primary_logic": "编目型",
+    "tags": [
+      2,
+      6
+    ],
+    "source_kind": "用户PPT",
+    "source": "image32.png",
+    "evidence_level": "图像已观察；业务源数据未完整恢复",
+    "parent_artwork": "P003"
+  },
+  {
+    "id": "P005",
+    "title": "五步曲线流程模板",
+    "path": "02-信息图形类型案例/05-流程图型-Process/案例/P005-五步曲线流程模板/分析.md",
+    "primary_logic": "编年型",
+    "tags": [
+      5
+    ],
+    "source_kind": "用户PPT",
+    "source": "image54.png",
+    "evidence_level": "图像已观察；业务源数据未完整恢复",
+    "parent_artwork": null
+  },
+  {
+    "id": "P006",
+    "title": "统计表达方式对照",
+    "path": "02-信息图形类型案例/06-比较型-Comparison/案例/P006-统计表达方式对照/分析.md",
+    "primary_logic": "编年型",
+    "tags": [
+      6
+    ],
+    "source_kind": "用户PPT",
+    "source": "image6.png",
+    "evidence_level": "图像已观察；业务源数据未完整恢复",
+    "parent_artwork": null
+  },
+  {
+    "id": "P007",
+    "title": "组织层级结构模板",
+    "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/P007-组织层级结构模板/分析.md",
+    "primary_logic": "层级型",
+    "tags": [
+      9
+    ],
+    "source_kind": "用户PPT",
+    "source": "image45.png",
+    "evidence_level": "图像已观察；业务源数据未完整恢复",
+    "parent_artwork": null
+  },
+  {
+    "id": "P008",
+    "title": "抽象树状关系图",
+    "path": "02-信息图形类型案例/09-层级表现型-Hierarchical/案例/P008-抽象树状关系图/分析.md",
+    "primary_logic": "层级型",
+    "tags": [
+      9
+    ],
+    "source_kind": "用户PPT",
+    "source": "image48.png",
+    "evidence_level": "图像已观察；业务源数据未完整恢复",
+    "parent_artwork": null
+  },
+  {
+    "id": "P009",
+    "title": "股市历史回撤注释折线",
+    "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/P009-股市历史回撤注释折线/分析.md",
+    "primary_logic": "编年型",
+    "tags": [
+      10
+    ],
+    "source_kind": "用户PPT",
+    "source": "image7.png",
+    "evidence_level": "图像已观察；业务源数据未完整恢复",
+    "parent_artwork": null
+  },
+  {
+    "id": "P010",
+    "title": "财富份额立体饼图",
+    "path": "02-信息图形类型案例/10-单一图表型-Single-Chart/案例/P010-财富份额立体饼图/分析.md",
+    "primary_logic": "编目型",
+    "tags": [
+      10,
+      16
+    ],
+    "source_kind": "用户PPT",
+    "source": "image8.png",
+    "evidence_level": "图像已观察；业务源数据未完整恢复",
+    "parent_artwork": null
+  },
+  {
+    "id": "P011",
+    "title": "眼球剖面示意",
+    "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/P011-眼球剖面示意/分析.md",
+    "primary_logic": "编目型",
+    "tags": [
+      12
+    ],
+    "source_kind": "用户PPT",
+    "source": "image19.png",
+    "evidence_level": "图像已观察；业务源数据未完整恢复",
+    "parent_artwork": null
+  },
+  {
+    "id": "P012",
+    "title": "脑区与社会认知说明图",
+    "path": "02-信息图形类型案例/12-解剖型-Anatomical/案例/P012-脑区与社会认知说明图/分析.md",
+    "primary_logic": "编目型",
+    "tags": [
+      12
+    ],
+    "source_kind": "用户PPT",
+    "source": "image16.png",
+    "evidence_level": "图像已观察；业务源数据未完整恢复",
+    "parent_artwork": null
+  },
+  {
+    "id": "P013",
+    "title": "火星旅程主题示意",
+    "path": "02-信息图形类型案例/16-三维型-3D/案例/P013-火星旅程主题示意/分析.md",
+    "primary_logic": "编年型",
+    "tags": [
+      16
+    ],
+    "source_kind": "用户PPT",
+    "source": "image13.png",
+    "evidence_level": "图像已观察；业务源数据未完整恢复",
+    "parent_artwork": null
+  },
+  {
+    "id": "P014",
+    "title": "美国历史专题地图",
+    "path": "02-信息图形类型案例/07-地标型-Location/案例/P014-美国历史专题地图/分析.md",
+    "primary_logic": "地理图型",
+    "tags": [
+      7
+    ],
+    "source_kind": "用户PPT",
+    "source": "image56.png",
+    "evidence_level": "图像已观察；业务源数据未完整恢复",
+    "parent_artwork": null
+  },
+  {
+    "id": "E001",
+    "title": "地球温度时间轴",
+    "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/E001-地球温度时间轴/分析.md",
+    "primary_logic": "编年型",
+    "tags": [
+      3,
+      14,
+      15
+    ],
+    "source_kind": "外部补充",
+    "source": "https://xkcd.com/1732/",
+    "evidence_level": "官方作品说明已核验",
+    "parent_artwork": null
+  },
+  {
+    "id": "E002",
+    "title": "电影叙事关系图",
+    "path": "02-信息图形类型案例/03-时间轴型-Timeline/案例/E002-电影叙事关系图/分析.md",
+    "primary_logic": "编年型",
+    "tags": [
+      3,
+      14,
+      15
+    ],
+    "source_kind": "外部补充",
+    "source": "https://xkcd.com/657/",
+    "evidence_level": "官方作品说明已核验",
+    "parent_artwork": null
+  },
+  {
+    "id": "E003",
+    "title": "行星形成食谱",
+    "path": "02-信息图形类型案例/04-示意图型-How-to/案例/E003-行星形成食谱/分析.md",
+    "primary_logic": "编年型",
+    "tags": [
+      4
+    ],
+    "source_kind": "外部补充",
+    "source": "https://science.nasa.gov/asset/webb/recipe-for-planet-formation/",
+    "evidence_level": "官方作品说明已核验",
+    "parent_artwork": null
+  },
+  {
+    "id": "E004",
+    "title": "低云照片辨识图集",
+    "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/E004-低云照片辨识图集/分析.md",
+    "primary_logic": "编目型",
+    "tags": [
+      8,
+      2
+    ],
+    "source_kind": "外部补充",
+    "source": "https://www.weather.gov/key/low_clouds",
+    "evidence_level": "官方作品说明已核验",
+    "parent_artwork": null
+  },
+  {
+    "id": "E005",
+    "title": "高云照片辨识图集",
+    "path": "02-信息图形类型案例/08-图片式-Photo-graphic/案例/E005-高云照片辨识图集/分析.md",
+    "primary_logic": "编目型",
+    "tags": [
+      8
+    ],
+    "source_kind": "外部补充",
+    "source": "https://www.weather.gov/key/high_clouds",
+    "evidence_level": "官方作品说明已核验",
+    "parent_artwork": null
+  },
+  {
+    "id": "E006",
+    "title": "Jason Davies词云生成器默认示例",
+    "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/E006-Jason Davies词云生成器默认示例/分析.md",
+    "primary_logic": "层级型",
+    "tags": [
+      17,
+      11
+    ],
+    "source_kind": "外部补充",
+    "source": "https://www.jasondavies.com/wordcloud/",
+    "evidence_level": "官方发布页及官方预览已观察；完整业务数据未恢复",
+    "parent_artwork": null
+  },
+  {
+    "id": "E007",
+    "title": "D3 Word cloud作者示例",
+    "path": "02-信息图形类型案例/17-词云信息图-Word-Cloud/案例/E007-D3 Word cloud作者示例/分析.md",
+    "primary_logic": "层级型",
+    "tags": [
+      17,
+      11
+    ],
+    "source_kind": "外部补充",
+    "source": "https://observablehq.com/@d3/word-cloud",
+    "evidence_level": "官方发布页及官方预览已观察；完整业务数据未恢复",
+    "parent_artwork": null
+  },
+  {
+    "id": "E008",
+    "title": "Paul Holcomb信息图简历",
+    "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/E008-Paul Holcomb信息图简历/分析.md",
+    "primary_logic": "编目型",
+    "tags": [
+      13
+    ],
+    "source_kind": "外部补充",
+    "source": "https://dribbble.com/shots/991732-Infographic-Resume",
+    "evidence_level": "官方发布页及官方预览已观察；完整业务数据未恢复",
+    "parent_artwork": null
+  },
+  {
+    "id": "E009",
+    "title": "James Cabrera信息图简历",
+    "path": "02-信息图形类型案例/13-视觉简历-Visual-Resume/案例/E009-James-Cabrera信息图简历/分析.md",
+    "primary_logic": "编年型",
+    "tags": [
+      13
+    ],
+    "source_kind": "外部补充",
+    "source": "https://dribbble.com/shots/1814091-Inforgraphic-Resume",
+    "evidence_level": "作者发布页与官方作品照片已观察；完整履历数据未转录",
+    "parent_artwork": null
+  },
+  {
+    "id": "CASE-0001",
+    "title": "Fortune500都市圈营收分布",
+    "path": "02-信息图形类型案例/07-地标型-Location/案例/CASE-0001-Fortune500都市圈营收分布/分析.md",
+    "primary_logic": "地理图型",
+    "tags": [
+      7
+    ],
+    "source_kind": "继承案例",
+    "source": "fengbaifan/Infographic-Style-Repository",
+    "evidence_level": "继承原分析；本次未重新核验全部业务数据",
+    "parent_artwork": null
+  },
+  {
+    "id": "CASE-0002",
+    "title": "Our-Process-曲线流程信息图",
+    "path": "02-信息图形类型案例/05-流程图型-Process/案例/CASE-0002-Our-Process-曲线流程信息图/分析.md",
+    "primary_logic": "编年型",
+    "tags": [
+      5
+    ],
+    "source_kind": "继承案例",
+    "source": "fengbaifan/Infographic-Style-Repository",
+    "evidence_level": "继承原分析；本次未重新核验全部业务数据",
+    "parent_artwork": null
+  }
+]

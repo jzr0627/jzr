@@ -1,0 +1,32 @@
+{
+  "review_date": "2026-11-30",
+  "local_sources": [
+    {
+      "file": "10文档版本.zip",
+      "original_path": "D:\\fenbaifan\\fbf\\10文档版本.zip",
+      "size_bytes": 265477,
+      "sha256": "848099b1cf2169a8d7be17ffd56beeb4528e85bccb661917f6a5c4a1d553728e"
+    },
+    {
+      "file": "交互信息设计_编辑版.pptx",
+      "original_path": "D:\\fenbaifan\\fbf\\交互信息设计_编辑版.pptx",
+      "size_bytes": 32706790,
+      "sha256": "0cf6d6651f97be7149383e88a9ffd4149d510035261db1829b99eceb3b40de8c"
+    },
+    {
+      "file": "AI视觉风格克隆体系说明文档_VSCF.md",
+      "original_path": "D:\\fenbaifan\\fbf\\AI视觉风格克隆体系说明文档_VSCF.md",
+      "size_bytes": 4615,
+      "sha256": "a640c0d6a63e99f2142c954a1c9c1ea90fffa90ddf0bd24986e3da8e5f708001"
+    }
+  ],
+  "upstream": {
+    "url": "https://github.com/fengbaifan/Infographic-Style-Repository",
+    "commit": "888e9e0691b091c23dcddf71a8695fa1ed008b79"
+  },
+  "earlier_url": "https://github.com/fengbaifan/xinxikeshihua",
+  "earlier_url_status": "GitHub接口返回迁移；未另建重复仓库",
+  "target": "https://github.com/jzr0627/jzr",
+  "publication_status": "approved_for_publication",
+  "publication_approval_date": "2026-11-30"
+}

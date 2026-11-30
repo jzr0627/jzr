@@ -1,0 +1,7 @@
+.work/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+00-参考资料/本地原图/
+

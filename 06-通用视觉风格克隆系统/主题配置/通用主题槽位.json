@@ -1,0 +1,38 @@
+{
+  "subject_id": "TEMPLATE",
+  "topic": {
+    "zh": "{{主题}}",
+    "en": "{{TOPIC}}"
+  },
+  "category": {
+    "zh": "{{载体类别}}",
+    "en": "{{CATEGORY}}"
+  },
+  "objects": {
+    "zh": "{{对象或数据模块}}",
+    "en": "{{OBJECTS_OR_DATA_MODULES}}"
+  },
+  "data_reference": {
+    "zh": "{{数据与来源路径}}",
+    "en": "{{DATA_AND_SOURCE_PATH}}"
+  },
+  "text": {
+    "zh": "{{已核验文案}}",
+    "en": "{{VERIFIED_COPY}}"
+  },
+  "aspect_ratio": "2:3",
+  "adaptation": {
+    "zh": {
+      "color_projection": "将新类别映射到既定色彩角色，正文保留深紫灰",
+      "material_translation": "所有主题对象概括为平涂几何图符",
+      "layout_reflow": "按画幅重排卡片，组内与组间距离关系保持；内容过长拆页",
+      "focus_mapping": "将标题锚点转移到新主题，次锚点用于真实对照或分类"
+    },
+    "en": {
+      "color_projection": "Map categories to existing color roles; keep body text dark violet-gray",
+      "material_translation": "Abstract all new-topic objects into flat geometric symbols",
+      "layout_reflow": "Reflow cards for the aspect ratio while preserving spacing hierarchy; paginate overflow",
+      "focus_mapping": "Move the heading anchor to the new topic and secondary anchors to genuine comparisons or categories"
+    }
+  }
+}

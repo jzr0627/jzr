@@ -1,0 +1,155 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Bilingual evidence-backed style profile",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "style_id",
+    "profile_version",
+    "reference",
+    "fixed_style",
+    "excluded_content",
+    "adaptation_policy",
+    "constraints"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "1.0"
+    },
+    "style_id": {
+      "type": "string",
+      "pattern": "^STYLE-[0-9]{4}$"
+    },
+    "profile_version": {
+      "type": "string"
+    },
+    "reference": {
+      "type": "object"
+    },
+    "fixed_style": {
+      "type": "object",
+      "required": [
+        "dimensions",
+        "extensions",
+        "tokens"
+      ],
+      "properties": {
+        "dimensions": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": [
+            "style_identity",
+            "color_system",
+            "lighting_system",
+            "composition_system",
+            "scale_system",
+            "painting_language",
+            "edge_control",
+            "finish_control",
+            "information_density",
+            "material_texture",
+            "subject_integration",
+            "visual_anchor",
+            "visual_tension"
+          ],
+          "properties": {
+            "style_identity": {
+              "$ref": "#/$defs/rule"
+            },
+            "color_system": {
+              "$ref": "#/$defs/rule"
+            },
+            "lighting_system": {
+              "$ref": "#/$defs/rule"
+            },
+            "composition_system": {
+              "$ref": "#/$defs/rule"
+            },
+            "scale_system": {
+              "$ref": "#/$defs/rule"
+            },
+            "painting_language": {
+              "$ref": "#/$defs/rule"
+            },
+            "edge_control": {
+              "$ref": "#/$defs/rule"
+            },
+            "finish_control": {
+              "$ref": "#/$defs/rule"
+            },
+            "information_density": {
+              "$ref": "#/$defs/rule"
+            },
+            "material_texture": {
+              "$ref": "#/$defs/rule"
+            },
+            "subject_integration": {
+              "$ref": "#/$defs/rule"
+            },
+            "visual_anchor": {
+              "$ref": "#/$defs/rule"
+            },
+            "visual_tension": {
+              "$ref": "#/$defs/rule"
+            }
+          }
+        },
+        "extensions": {
+          "type": "object",
+          "additionalProperties": {
+            "$ref": "#/$defs/rule"
+          }
+        },
+        "tokens": {
+          "type": "object"
+        }
+      }
+    },
+    "excluded_content": {
+      "type": "object"
+    },
+    "adaptation_policy": {
+      "type": "object"
+    },
+    "constraints": {
+      "type": "object"
+    }
+  },
+  "$defs": {
+    "rule": {
+      "type": "object",
+      "required": [
+        "zh",
+        "en",
+        "short_zh",
+        "evidence",
+        "confidence"
+      ],
+      "properties": {
+        "zh": {
+          "type": "string",
+          "minLength": 1
+        },
+        "en": {
+          "type": "string",
+          "minLength": 1
+        },
+        "short_zh": {
+          "type": "string",
+          "minLength": 1
+        },
+        "evidence": {
+          "type": "string",
+          "minLength": 1
+        },
+        "confidence": {
+          "enum": [
+            "observed",
+            "estimated",
+            "proposed"
+          ]
+        }
+      }
+    }
+  }
+}

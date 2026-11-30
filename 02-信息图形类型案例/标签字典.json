@@ -1,0 +1,87 @@
+{
+  "primary_logic": [
+    "编年型",
+    "层级型",
+    "编目型",
+    "字母表型",
+    "地理图型"
+  ],
+  "presentation_tags": [
+    {
+      "id": 1,
+      "name": "01-混合型-Mixed-Charts"
+    },
+    {
+      "id": 2,
+      "name": "02-文字型列表型-Informational-List"
+    },
+    {
+      "id": 3,
+      "name": "03-时间轴型-Timeline"
+    },
+    {
+      "id": 4,
+      "name": "04-示意图型-How-to"
+    },
+    {
+      "id": 5,
+      "name": "05-流程图型-Process"
+    },
+    {
+      "id": 6,
+      "name": "06-比较型-Comparison"
+    },
+    {
+      "id": 7,
+      "name": "07-地标型-Location"
+    },
+    {
+      "id": 8,
+      "name": "08-图片式-Photo-graphic"
+    },
+    {
+      "id": 9,
+      "name": "09-层级表现型-Hierarchical"
+    },
+    {
+      "id": 10,
+      "name": "10-单一图表型-Single-Chart"
+    },
+    {
+      "id": 11,
+      "name": "11-文字可视化-Visualized-Text"
+    },
+    {
+      "id": 12,
+      "name": "12-解剖型-Anatomical"
+    },
+    {
+      "id": 13,
+      "name": "13-视觉简历-Visual-Resume"
+    },
+    {
+      "id": 14,
+      "name": "14-手稿型-Hand-drawn"
+    },
+    {
+      "id": 15,
+      "name": "15-编年编目复合型-Hybrid"
+    },
+    {
+      "id": 16,
+      "name": "16-三维型-3D"
+    },
+    {
+      "id": 17,
+      "name": "17-词云信息图-Word-Cloud"
+    }
+  ],
+  "method_tags": [
+    {
+      "id": "method:ISOTYPE",
+      "kind": "design_method",
+      "definition": "标准化图符、信息转译及明确单位的图像统计方法；非图形类型",
+      "reference": "../03-ISOTYPE信息图/00-ISOTYPE概念与方法.md"
+    }
+  ]
+}

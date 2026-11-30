@@ -1,0 +1,37 @@
+[
+  {
+    "id": "ISO-01",
+    "path": "03-ISOTYPE信息图/案例/ISO-01-动物寿命的折返标尺/分析.md",
+    "source": "https://isotyperevisited.org/2012/08/health-knowledge-and-modern-man.php",
+    "image_url": "https://isotyperevisited.org/Compton_Animals.jpg",
+    "status": "official_image_observed_business_data_partial"
+  },
+  {
+    "id": "ISO-02",
+    "path": "03-ISOTYPE信息图/案例/ISO-02-橡胶生产的发展/分析.md",
+    "source": "https://isotyperevisited.org/2009/09/gesellschaft-und-wirtschaft.php",
+    "image_url": "https://www.isotyperevisited.org/GW45.jpg",
+    "status": "official_image_observed_business_data_partial"
+  },
+  {
+    "id": "ISO-03",
+    "path": "03-ISOTYPE信息图/案例/ISO-03-世界汽车数量/分析.md",
+    "source": "https://isotyperevisited.org/2009/09/gesellschaft-und-wirtschaft.php",
+    "image_url": "https://isotyperevisited.org/GuW56_main.jpg",
+    "status": "official_image_observed_business_data_partial"
+  },
+  {
+    "id": "ISO-04",
+    "path": "03-ISOTYPE信息图/案例/ISO-04-南美洲土地利用/分析.md",
+    "source": "https://isotyperevisited.org/2012/08/health-knowledge-and-modern-man.php",
+    "image_url": "https://isotyperevisited.org/Compton_South_America.jpg",
+    "status": "official_image_observed_business_data_partial"
+  },
+  {
+    "id": "ISO-05",
+    "path": "03-ISOTYPE信息图/案例/ISO-05-城乡托育名额比较/分析.md",
+    "source": "https://isotyperevisited.org/2010/09/isotype-revisited.php",
+    "image_url": "https://www.isotyperevisited.org/05_Izostat_creches.jpg",
+    "status": "official_image_observed_business_data_partial"
+  }
+]

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "G01-01",
+    "principle": "G01",
+    "path": "05-Gestalt视觉组织原则/案例/G01-接近律-Proximity/G01-01-点阵的组间留白/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image30.png"
+  },
+  {
+    "id": "G01-02",
+    "principle": "G01",
+    "path": "05-Gestalt视觉组织原则/案例/G01-接近律-Proximity/G01-02-树形素材的模块分组/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image58.png"
+  },
+  {
+    "id": "G02-01",
+    "principle": "G02",
+    "path": "05-Gestalt视觉组织原则/案例/G02-相似律-Similarity/G02-01-三角形颜色相似/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image31.png"
+  },
+  {
+    "id": "G02-02",
+    "principle": "G02",
+    "path": "05-Gestalt视觉组织原则/案例/G02-相似律-Similarity/G02-02-立方体阵列中的差异项/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image27.png"
+  },
+  {
+    "id": "G03-01",
+    "principle": "G03",
+    "path": "05-Gestalt视觉组织原则/案例/G03-良好连续律-Good-Continuation/G03-01-交叉波浪的路径补续/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image31.png"
+  },
+  {
+    "id": "G03-02",
+    "principle": "G03",
+    "path": "05-Gestalt视觉组织原则/案例/G03-良好连续律-Good-Continuation/G03-02-五步色带路径/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image54.png"
+  },
+  {
+    "id": "G04-01",
+    "principle": "G04",
+    "path": "05-Gestalt视觉组织原则/案例/G04-共同命运律-Common-Fate/G04-01-同向平移的节点组/分析.md",
+    "evidence_type": "design_experiment",
+    "source": "motion-1"
+  },
+  {
+    "id": "G04-02",
+    "principle": "G04",
+    "path": "05-Gestalt视觉组织原则/案例/G04-共同命运律-Common-Fate/G04-02-相近点的运动分组竞争/分析.md",
+    "evidence_type": "design_experiment",
+    "source": "motion-2"
+  },
+  {
+    "id": "G05-01",
+    "principle": "G05",
+    "path": "05-Gestalt视觉组织原则/案例/G05-共同区域律-Common-Region/G05-01-圈内点的共同区域/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image33.png"
+  },
+  {
+    "id": "G05-02",
+    "principle": "G05",
+    "path": "05-Gestalt视觉组织原则/案例/G05-共同区域律-Common-Region/G05-02-长图卡片的同域组织/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image31.png"
+  },
+  {
+    "id": "G06-01",
+    "principle": "G06",
+    "path": "05-Gestalt视觉组织原则/案例/G06-连接律-Connectedness/G06-01-组织图连接关系/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image45.png"
+  },
+  {
+    "id": "G06-02",
+    "principle": "G06",
+    "path": "05-Gestalt视觉组织原则/案例/G06-连接律-Connectedness/G06-02-啤酒图谱的连接网络/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image4.jpeg"
+  },
+  {
+    "id": "G07-01",
+    "principle": "G07",
+    "path": "05-Gestalt视觉组织原则/案例/G07-同步律-Synchrony/G07-01-同时淡入的非邻近节点/分析.md",
+    "evidence_type": "design_experiment",
+    "source": "sync-1"
+  },
+  {
+    "id": "G07-02",
+    "principle": "G07",
+    "path": "05-Gestalt视觉组织原则/案例/G07-同步律-Synchrony/G07-02-同相色变的远隔节点/分析.md",
+    "evidence_type": "design_experiment",
+    "source": "sync-2"
+  },
+  {
+    "id": "G08-01",
+    "principle": "G08",
+    "path": "05-Gestalt视觉组织原则/案例/G08-闭合律-Closure/G08-01-缺口圆暗示三角轮廓/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image23.png"
+  },
+  {
+    "id": "G08-02",
+    "principle": "G08",
+    "path": "05-Gestalt视觉组织原则/案例/G08-闭合律-Closure/G08-02-橄榄球的轮廓省略/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image31.png"
+  },
+  {
+    "id": "G09-01",
+    "principle": "G09",
+    "path": "05-Gestalt视觉组织原则/案例/G09-对称律-Symmetry/G09-01-双侧侧脸与花瓶/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image14.png"
+  },
+  {
+    "id": "G09-02",
+    "principle": "G09",
+    "path": "05-Gestalt视觉组织原则/案例/G09-对称律-Symmetry/G09-02-对称尖括号的组合/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image31.png"
+  },
+  {
+    "id": "G10-01",
+    "principle": "G10",
+    "path": "05-Gestalt视觉组织原则/案例/G10-平行律-Parallelism/G10-01-曲线色带的平行边界/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image54.png"
+  },
+  {
+    "id": "G10-02",
+    "principle": "G10",
+    "path": "05-Gestalt视觉组织原则/案例/G10-平行律-Parallelism/G10-02-竖线背景的平行组织/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image24.png"
+  },
+  {
+    "id": "G11-01",
+    "principle": "G11",
+    "path": "05-Gestalt视觉组织原则/案例/G11-图底关系-Figure–Ground-Organization/G11-01-鲁宾花瓶图底反转/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image14.png"
+  },
+  {
+    "id": "G11-02",
+    "principle": "G11",
+    "path": "05-Gestalt视觉组织原则/案例/G11-图底关系-Figure–Ground-Organization/G11-02-点纹中的人物与背景/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image52.png"
+  },
+  {
+    "id": "G12-01",
+    "principle": "G12",
+    "path": "05-Gestalt视觉组织原则/案例/G12-良好形态原则-Prägnanz/G12-01-装饰扶手椅到简化扶手椅/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image31.png"
+  },
+  {
+    "id": "G12-02",
+    "principle": "G12",
+    "path": "05-Gestalt视觉组织原则/案例/G12-良好形态原则-Prägnanz/G12-02-复杂圆环的整体归并/分析.md",
+    "evidence_type": "image_observation",
+    "source": "image33.png"
+  }
+]

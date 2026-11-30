@@ -1,0 +1,97 @@
+{
+  "metadata": {
+    "style_id": "STYLE-0001",
+    "profile_version": "1.0.0",
+    "style_fingerprint": "f9f8d446915e332b3f4230e2df0bf830c906f9e6f55e3c085ce072045bf05c3f",
+    "subject_id": "MUSEUM",
+    "language": "en",
+    "generation_status": "prompt_only_not_image_validated"
+  },
+  "fixed_style": {
+    "dimensions": {
+      "style_identity": "Flat educational infographic using section cards, geometric diagrams and before/after comparisons; flat fills without photographs.",
+      "color_system": "Use cream for content, teal for the outer ground, dark violet-gray for text and diagrams, and coral/gold for headings only; retain token colors and roles; ratios are transfer targets.",
+      "lighting_system": "Use flat local colors with no global lighting, cast shadows or realistic highlights; local ribbon shading only explains folds.",
+      "composition_system": "Stack cards vertically, place explanations above diagrams and pair comparisons left/right; retain this grammar on topic changes, reflow only the card grid on aspect changes.",
+      "scale_system": "Keep symbols equal in size within a diagram level; headings are clearly larger than body copy; do not bind new topics to old object sizes.",
+      "painting_language": "Build objects from simplified geometric silhouettes, flat fills and few thin lines; abstract new objects to comparable complexity.",
+      "edge_control": "Keep diagram and section edges crisp, avoid depth-of-field blur; the three edge levels share clarity in this flat style.",
+      "finish_control": "Use consistent vector-like finish across modules; include only details required for recognition and explanation, without unfinished brush effects.",
+      "information_density": "Express one clear claim per card; leave space between text, diagrams and comparison labels; split long content across cards or pages.",
+      "material_texture": "Keep surfaces smooth without paper grain, photo noise or plastic 3D material; exclude web compression artifacts from the style.",
+      "subject_integration": "Embed new-topic graphics in cream cards using the same silhouette complexity and dark violet-gray; keep object nouns in the subject layer.",
+      "visual_anchor": "Use heading ribbons as primary anchors, comparison diagrams as secondary anchors, explanatory text as tertiary; distribute accent colors sparingly.",
+      "visual_tension": "Create contrast through light/dark, detailed/simplified and before/after differences; preserve legend semantics and factual content."
+    },
+    "extensions": {
+      "typography": "For Chinese transfer, use a Source Han Serif-like heading and Source Han Sans-like body role; apply token size ratios; these are proposed substitutes, not identified original fonts.",
+      "symbol_geometry": "Keep symbol size, stroke width and abstraction consistent within modules; enable ISOTYPE counting only with an explicit unit legend.",
+      "negative_constraints": "Exclude photo textures, realistic 3D, metallic reflections, background grain and copied old-topic text; do not alter new data."
+    },
+    "tokens": {
+      "palette": [
+        {
+          "role": "content",
+          "hex": "#EFE6D0",
+          "ratio": 0.65
+        },
+        {
+          "role": "ground",
+          "hex": "#76BDB8",
+          "ratio": 0.15
+        },
+        {
+          "role": "ink",
+          "hex": "#35303F",
+          "ratio": 0.12
+        },
+        {
+          "role": "coral",
+          "hex": "#E95D75",
+          "ratio": 0.04
+        },
+        {
+          "role": "gold",
+          "hex": "#F9B51B",
+          "ratio": 0.04
+        }
+      ],
+      "palette_ratio_status": "design_target_not_exact_pixel_measurement",
+      "spacing_unit_px_at_1000px_width": 8,
+      "within_group_spacing_units": [
+        2,
+        3
+      ],
+      "between_group_spacing_units": [
+        5,
+        8
+      ],
+      "heading_body_size_ratio": 2.0,
+      "line_height_body_em": 1.5,
+      "stroke_width_px_at_1000px_width": 3,
+      "token_status": "proposed_normalized_transfer_parameters_not_measured_originals"
+    }
+  },
+  "adaptation": {
+    "color_projection": "Map categories to existing color roles; keep body text dark violet-gray",
+    "material_translation": "Abstract all new-topic objects into flat geometric symbols",
+    "layout_reflow": "Reflow cards for the aspect ratio while preserving spacing hierarchy; paginate overflow",
+    "focus_mapping": "Move the heading anchor to the new topic and secondary anchors to genuine comparisons or categories"
+  },
+  "subject": {
+    "topic": "Museum visitor guide",
+    "category": "visitor-guide infographic",
+    "objects": "gallery categories and visit steps",
+    "data_reference": "bind verified gallery and accessibility information",
+    "text": "bind verified gallery names and navigation copy"
+  },
+  "output": {
+    "aspect_ratio": "3:2"
+  },
+  "constraints": [
+    "Preserve source values, units, scales and category meanings",
+    "Leave unknown values missing and disclose them; never invent data",
+    "Keep reference-topic nouns and brand marks out of fixed style",
+    "Output prompts pending validation; do not claim generated or perfect replicas"
+  ]
+}
